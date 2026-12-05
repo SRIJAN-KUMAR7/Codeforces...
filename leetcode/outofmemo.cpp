@@ -14,19 +14,21 @@ while (t--){
     for(int i=0;i<n;i++){
         cin>>arr[i];
     }
-    vector<int>narr=arr;
+    vector<long long>add(n,0);
+    vector<int>lst(n,-1);
+    int rt=-1;
+    
     for(int i=0;i<m;i++){
           int b;
           long long c;
           cin>>b>>c;
           b=b-1;
+
+          if(lst[b]<rt){
+            add[b]=0;
+          }
           
-          if(narr[b]>h-c){
-            narr=arr;
-          }
-          else{
-            narr[b]+=c;
-          }
+          
 
     }
     for(int i=0;i<n;i++){
